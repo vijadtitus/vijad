@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | AI Agents Hub</title>
+    <meta name="description" content="Simple login page for AI Agents Hub.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page-wrapper">
+        <div class="navbar">
+            <div class="container nav-content">
+                <div class="logo">AI Agents Hub</div>
+                <button class="menu-toggle" type="button" aria-label="Open navigation">&#9776;</button>
+                <div class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="what-is-ai.html">What is AI</a>
+                    <a href="types-of-agents.html">Types of Agents</a>
+                    <a href="applications.html">Applications</a>
+                    <a href="explore-agents.html">Explore Agents</a>
+                    <a href="about.html">About</a>
+                    <a class="active" href="login.html">Login</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="container login-page">
+            <div class="login-box">
+                <div class="section-intro">
+                    <img class="section-icon" src="images/icon3.png" alt="Login icon">
+                    <strong>Member access</strong>
+                </div>
+                <h1>Login</h1>
+                <p>Enter your email and password to access your account.</p>
+
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input id="email" type="email" name="email" placeholder="Enter your email">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input id="password" type="password" name="password" placeholder="Enter your password">
+                    </div>
+
+                    <div class="form-links">
+                        <a href="login.html">Forgot Password?</a>
+                        <a href="login.html">Sign Up</a>
+                    </div>
+
+                    <button class="button" type="submit">Login</button>
+                    <div id="formMessage" class="message"></div>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer">
+            <div class="container footer-content">
+                <div class="footer-links">
+                    <a href="about.html">Privacy Policy</a>
+                    <a href="about.html">Terms of Service</a>
+                    <a href="mailto:info@aiagentshub.co.uk">Contact</a>
+                </div>
+                <div>&copy; 2026 AI Agents Hub</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
